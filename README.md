@@ -4,26 +4,23 @@
 
 # Joshva Jashper W
 
-### Aspiring QA Automation Engineer · B.E. Computer Science & Engineering student
-
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2600&pause=800&color=45D6C5&center=true&vCenter=true&width=820&lines=%24+whoami;Joshva+Jashper+%7C+QA+Automation;UI+%2B+API+%2B+reliable+test+systems;Find+the+edge+case+before+production;%24+ship+--tested+--repeatable" alt="Animated typing introduction" />
-</a>
+**QA Automation · Software Engineer in Test · B.E. CSE (2028)**
 
 <p>
+  <a href="https://joshva-jashper.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20website-C83222?style=for-the-badge" alt="Visit portfolio website" /></a>
   <a href="https://github.com/Joshva-Jashper"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/joshva-jashper-w-37a44a331"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:joshvajaspher6@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://leetcode.com/u/Joshva_Jashper/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 </p>
 
-<img src="https://img.shields.io/badge/OPEN%20TO-QA%20AUTOMATION%20%7C%20SDET%20INTERNSHIPS-2EA3F2?style=for-the-badge" alt="Open to QA Automation and SDET internships" />
+<img src="https://img.shields.io/badge/OPEN%20TO-QA%20AUTOMATION%20%7C%20SDET%20INTERNSHIPS-A4271A?style=for-the-badge" alt="Open to QA Automation and SDET internships" />
 
 </div>
 
 ---
 
-## About Me
+## 01 / About me
 
 I’m a third-year **B.E. Computer Science and Engineering student** at Sri Shakthi Institute of Engineering and Technology, Coimbatore, graduating in **2028**. I enjoy finding the ways software can fail for real users and building practical automation to catch those issues earlier.
 
@@ -34,10 +31,18 @@ My current focus is **Python, Playwright, pytest, UI and REST API testing, test 
 - **Automation:** Playwright, pytest, Selenium, Page Object Model, data-driven testing
 - **API & reporting:** Postman, REST, JSON Schema, Allure
 
-## Featured Projects
+## 02 / Selected work
+
+<img src="assets/project-metrics.svg" width="100%" alt="68 payment automation tests, 42 e-commerce automation tests, and 80 manual e-commerce cases" />
+
+### Project case studies
+
+Explore the test scenarios, architecture, and findings behind my work.
 
 ### [Payment Application UI & API Test Automation](https://github.com/Joshva-Jashper/banking-ui-api-test-framework)
 Playwright + pytest automation for a banking/payment application. Includes **68 UI and API tests**, reusable page objects and API clients, JSON-driven test data, schema validation, and end-to-end flows.
+
+**Finding:** Identified over-balance, zero, and negative payment defects, plus duplicate registration issues. Coverage: 40 API + 28 UI tests.
 
 `Python` `Playwright` `pytest` `Faker` `JSON Schema` `Allure`
 
@@ -47,7 +52,7 @@ A local-first pytest plugin and dashboard that tracks regression states, identif
 `Python` `pytest` `DuckDB` `FastAPI` `Playwright` `GitHub Actions`
 
 ### [Hybrid Test Automation Framework](https://github.com/Joshva-Jashper/hybrid-test-framework)
-A Playwright + pytest framework combining UI and API checks, data-driven testing, reusable page objects, Allure reports, and CI support. Includes **42 automated cases** and a manual test suite with traceability.
+A Playwright + pytest framework combining UI and API checks, data-driven testing, reusable page objects, Allure reports, and CI support. Includes **42 automated cases**, 80 manual cases, and traceability to 29 business requirements.
 
 `Python` `Playwright` `pytest` `Allure` `API Testing`
 
@@ -57,7 +62,13 @@ A security-focused project exploring detection of USB Rubber Ducky / BadUSB-styl
 ### [C++ Thread Pool](https://github.com/Joshva-Jashper/cpp-thread-pool) · [Problem Solving](https://github.com/Joshva-Jashper/Problem-Solving)
 Explore my concurrency work and coding-practice repository.
 
-## QA Toolbelt
+## 03 / From scenario to evidence
+
+<img src="assets/testing-process.svg" width="100%" alt="Animated workflow: define risk, design cases, automate repeatable checks, investigate and report" />
+
+I turn requirements into positive, negative, and boundary tests, automate repeatable checks, and investigate failures using logs, traces, and reports.
+
+## 04 / Tools & techniques
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -71,24 +82,24 @@ Explore my concurrency work and coding-practice repository.
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL / MySQL" />
 </p>
 
-## Achievements
+## 05 / Training & achievements
 
 - **1st place** — Python Coding Event, Sri Shakthi Institute of Engineering and Technology
 - **3rd place** — Buildathon, Sri Ramakrishna Engineering College
 - **Learn Playwright with Python (Web & API Automation)** — Udemy, 60.5 hours
 
-## GitHub Activity
+## 06 / GitHub activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Joshva-Jashper&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joshva-Jashper&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Joshva-Jashper&show_icons=true&theme=default&hide_border=true&bg_color=f5f3ee&title_color=a4271a&text_color=201d1b&icon_color=c83222&include_all_commits=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joshva-Jashper&layout=compact&theme=default&hide_border=true&bg_color=f5f3ee&title_color=a4271a&text_color=201d1b&icon_color=c83222" alt="Most used languages" />
   <br />
-  <img src="https://streak-stats.demolab.com?user=Joshva-Jashper&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=Joshva-Jashper&theme=default&hide_border=true&background=f5f3ee&ring=c83222&fire=c83222&currStreakLabel=a4271a" alt="GitHub contribution streak" />
 </div>
 
 ### Contribution graph animation
 
-The animated snake GIF below is generated from my contribution graph by the included GitHub Actions workflow. It refreshes daily and after changes to this profile repository.
+My contribution graph comes to life with an animated snake generated by GitHub Actions.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Joshva-Jashper/Joshva-Jashper/output/github-contribution-grid-snake-dark.gif" />
@@ -98,11 +109,12 @@ The animated snake GIF below is generated from my contribution graph by the incl
 
 > The snake image appears after the first successful run of the included workflow. GitHub Actions needs permission to write the generated `output` branch.
 
-## Connect
+## 07 / Let’s talk
 
 I’m interested in **QA Automation, software testing, SDET, and developer productivity** opportunities. If you’re building reliable products and need someone who enjoys finding edge cases, let’s connect.
 
 <div align="center">
+  <a href="https://joshva-jashper.github.io/portfolio/">Portfolio</a> ·
   <a href="mailto:joshvajaspher6@gmail.com">Email</a> ·
   <a href="https://www.linkedin.com/in/joshva-jashper-w-37a44a331">LinkedIn</a> ·
   <a href="https://github.com/Joshva-Jashper">GitHub</a> ·
