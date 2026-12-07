@@ -4,7 +4,7 @@
 
 <img src="assets/v2/hero.svg" width="100%" alt="Find the bug. Find out why. QA automation and SDET."/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-EXPLORE-C83222?style=for-the-badge)](https://joshva-jashper.github.io/portfolio/) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-24201E?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/joshva-jashper-w-37a44a331) [![LeetCode](https://img.shields.io/badge/LEETCODE-PRACTICE-24201E?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/Joshva_Jashper/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-EXPLORE-C83222?style=for-the-badge)](https://joshva-jashper.github.io/portfolio/) [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-24201E?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/joshva-jashper-wilson-37a44a331/) [![LeetCode](https://img.shields.io/badge/LEETCODE-PRACTICE-24201E?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/Joshva_Jashper/)
 
 </div>
 
@@ -96,6 +96,6 @@ testsentry dashboard
 
 <div align="center">
 
-[Portfolio](https://joshva-jashper.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/joshva-jashper-w-37a44a331) · [Email](mailto:joshvajaspher6@gmail.com)
+[Portfolio](https://joshva-jashper.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/joshva-jashper-wilson-37a44a331/) · [Email](mailto:joshvajaspher6@gmail.com)
 
 </div>
