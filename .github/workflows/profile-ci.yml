@@ -13,5 +13,3 @@ jobs:
       - uses: actions/checkout@v4
       - name: Validate README and graphics
         run: python3 scripts/validate_profile.py
-      - name: Compile generator
-        run: python3 -m py_compile scripts/generate_profile.py

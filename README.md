@@ -51,7 +51,18 @@ testsentry dashboard
 
 <img src="assets/v2/process.svg" width="100%" alt="Define risk, design cases, automate and investigate"/>
 
-Functional, regression, smoke, sanity and end-to-end testing · Negative and boundary cases · Page Object Model · Fixtures · Data-driven testing · Traceability · Root-cause analysis.
+| Category | Skills |
+| --- | --- |
+| **Testing Skills** | Automation Testing, Manual Testing, Regression Testing, Functional Testing, Sanity Testing, Smoke Testing, Page Object Model (POM), Data-Driven Testing, pytest, pytest Markers & Configuration, Test Reporting |
+| **Automation** | Playwright (UI & API Automation), Playwright MCP, Faker (Test Data Generation) |
+| **Programming Languages** | Python, C++ |
+| **API Testing** | Postman, REST API |
+| **Database** | SQL, MySQL |
+| **Version Control** | Git, GitHub |
+| **Testing Concept** | SDLC, STLC, Test Case Writing, Agile Workflow |
+| **Core CS** | Data Structures & Algorithms, Linux (Ubuntu) |
+
+**Additional techniques:** End-to-end testing, negative and boundary cases, fixtures, traceability, root-cause analysis, JSON Schema validation, Allure reporting, Selenium and GitHub Actions.
 
 ## 05 / Achievements
 
@@ -61,9 +72,18 @@ Functional, regression, smoke, sanity and end-to-end testing · Negative and bou
 
 ## 06 / Live GitHub activity
 
-[![Profile CI](https://github.com/Joshva-Jashper/Joshva-Jashper/actions/workflows/profile-ci.yml/badge.svg)](https://github.com/Joshva-Jashper/Joshva-Jashper/actions/workflows/profile-ci.yml) [![Refresh visuals](https://github.com/Joshva-Jashper/Joshva-Jashper/actions/workflows/profile-refresh.yml/badge.svg)](https://github.com/Joshva-Jashper/Joshva-Jashper/actions/workflows/profile-refresh.yml)
+[![Profile CI](https://github.com/Joshva-Jashper/Joshva-Jashper/actions/workflows/profile-ci.yml/badge.svg)](https://github.com/Joshva-Jashper/Joshva-Jashper/actions/workflows/profile-ci.yml) [![Arcade contributions](https://github.com/Joshva-Jashper/Joshva-Jashper/actions/workflows/profile-refresh.yml/badge.svg)](https://github.com/Joshva-Jashper/Joshva-Jashper/actions/workflows/profile-refresh.yml)
 
-<img src="assets/v3/repo-signals.svg" width="100%" alt="Public repository stars, forks and primary languages, refreshed daily"/>
+### Contribution arcade — Pac-Man
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Joshva-Jashper/Joshva-Jashper/arcade-output/pacman-contribution-graph-dark.svg"/>
+<img src="https://raw.githubusercontent.com/Joshva-Jashper/Joshva-Jashper/arcade-output/pacman-contribution-graph.svg" width="100%" alt="Pac-Man arcade animation generated from my GitHub contribution calendar"/>
+</picture>
+
+<sub>Generated daily with <a href="https://github.com/abozanona/pacman-contribution-graph">Arcade Contribution Graph Games</a>.</sub>
+
+### Contribution snake
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Joshva-Jashper/Joshva-Jashper/output/github-contribution-grid-snake-dark.svg"/>
