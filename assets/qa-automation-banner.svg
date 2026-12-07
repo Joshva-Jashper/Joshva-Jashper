@@ -1,52 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-  <title id="title">Joshva Jashper W — Aspiring QA Automation Engineer</title>
-  <desc id="desc">An animated dark technology banner with flowing cyan and violet accents.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#07111f"/>
-      <stop offset="0.55" stop-color="#111a35"/>
-      <stop offset="1" stop-color="#101022"/>
-    </linearGradient>
-    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#47e6d0"/>
-      <stop offset="0.5" stop-color="#6e8bff"/>
-      <stop offset="1" stop-color="#d66cff"/>
-      <animate attributeName="x1" values="0;1;0" dur="8s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="1;0;1" dur="8s" repeatCount="indefinite"/>
-    </linearGradient>
-    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
-      <path d="M44 0H0V44" fill="none" stroke="#9bb5ff" stroke-opacity=".07" stroke-width="1"/>
-    </pattern>
-    <radialGradient id="orb">
-      <stop offset="0" stop-color="#55e3d0" stop-opacity=".32"/>
-      <stop offset="1" stop-color="#55e3d0" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="softGlow" x="-50%" y="-100%" width="200%" height="300%">
-      <feGaussianBlur stdDeviation="7" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="28" fill="url(#grid)"/>
-  <circle cx="1020" cy="62" r="215" fill="url(#orb)">
-    <animate attributeName="cx" values="1020;950;1020" dur="11s" repeatCount="indefinite"/>
-    <animate attributeName="cy" values="62;120;62" dur="11s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="120" cy="300" r="180" fill="#745cff" opacity=".08">
-    <animate attributeName="r" values="160;205;160" dur="7s" repeatCount="indefinite"/>
-  </circle>
-  <path d="M0 250 C220 190 300 310 520 245 S850 180 1200 238" fill="none" stroke="url(#glow)" stroke-width="2" stroke-opacity=".45"/>
-  <path d="M0 258 C220 198 300 318 520 253 S850 188 1200 246" fill="none" stroke="url(#glow)" stroke-width="7" stroke-opacity=".15" filter="url(#softGlow)"/>
-  <g fill="#d8e5ff" opacity=".8">
-    <circle cx="140" cy="84" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
-    <circle cx="1080" cy="210" r="2"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
-    <circle cx="940" cy="92" r="1.5"><animate attributeName="opacity" values=".2;.9;.2" dur="2.5s" repeatCount="indefinite"/></circle>
-    <circle cx="330" cy="260" r="1.5"><animate attributeName="opacity" values=".9;.2;.9" dur="3.5s" repeatCount="indefinite"/></circle>
-  </g>
-  <g font-family="Inter, Segoe UI, Arial, sans-serif" text-anchor="middle">
-    <text x="600" y="119" fill="#9fb0d0" font-size="17" font-weight="600" letter-spacing="5">BUILDING CONFIDENCE THROUGH TESTING</text>
-    <text x="600" y="184" fill="#f3f6ff" font-size="48" font-weight="800" letter-spacing="1">JOSHVA JASHPER W</text>
-    <text x="600" y="224" fill="url(#glow)" font-size="22" font-weight="700" letter-spacing="3">ASPIRING QA AUTOMATION ENGINEER</text>
-  </g>
-  <rect x="1" y="1" width="1198" height="318" rx="27" fill="none" stroke="url(#glow)" stroke-opacity=".55" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 390" role="img" aria-labelledby="title desc">
+<title id="title">Joshva Jashper W — Find the bug. Find out why.</title><desc id="desc">Portfolio-inspired animated quality engineering dashboard, with a scanning diagnostic panel and moving signal.</desc>
+<defs>
+ <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#d8d1c6" stroke-width=".65"/></pattern>
+ <clipPath id="screen"><rect x="650" y="85" width="304" height="248" rx="6"/></clipPath>
+ <linearGradient id="scan" x2="0" y2="1"><stop stop-color="#c83222" stop-opacity="0"/><stop offset="1" stop-color="#c83222" stop-opacity=".27"/></linearGradient>
+ <style>@media (prefers-reduced-motion: reduce){.motion{display:none}}</style>
+</defs>
+<rect x="1" y="1" width="998" height="388" rx="14" fill="#f5f3ee" stroke="#d8d1c6" stroke-width="2"/>
+<path d="M24 63H976M24 345H976" stroke="#d8d1c6"/>
+<g font-family="monospace" font-size="13" fill="#5c5650">
+ <rect x="32" y="25" width="24" height="24" rx="3" fill="#c83222"/><path d="M39 37h10m-5-5v10" stroke="#fff" stroke-width="2"/>
+ <text x="68" y="42" font-weight="bold" fill="#201d1b">JOSHVA JASHPER W.</text>
+ <text x="970" y="42" text-anchor="end">QUALITY ENGINEERING / 01</text>
+ <text x="34" y="90" fill="#a4271a" letter-spacing="2">QA AUTOMATION / SDET</text>
+ <text x="34" y="370">COIMBATORE, INDIA</text><text x="970" y="370" text-anchor="end">PYTHON / PLAYWRIGHT / PYTEST</text>
+</g>
+<g font-family="Arial, sans-serif" font-weight="bold" letter-spacing="-2">
+ <text x="32" y="159" font-size="61" fill="#201d1b">Find the bug.</text>
+ <text x="32" y="226" font-size="61" fill="#201d1b">Find out <tspan fill="#c83222">why.</tspan></text>
+</g>
+<g fill="#5c5650" font-family="Arial, sans-serif" font-size="18"><text x="35" y="264">Browser automation. REST API testing.</text><text x="35" y="288">Evidence-driven failure analysis.</text></g>
+<circle cx="41" cy="320" r="5" fill="#31734b"/><circle class="motion" cx="41" cy="320" r="6" fill="none" stroke="#31734b"><animate attributeName="r" values="6;15;6" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0;.8" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="55" y="324" fill="#31734b" font-family="monospace" font-size="13" font-weight="bold">OPEN TO QA / SDET INTERNSHIPS</text>
+<rect x="635" y="74" width="333" height="263" rx="8" fill="#201d1b"/>
+<g clip-path="url(#screen)">
+ <rect x="650" y="85" width="304" height="248" fill="#262321"/><rect x="650" y="85" width="304" height="248" fill="url(#grid)" opacity=".13"/>
+ <g font-family="monospace" font-size="12" fill="#f5f3ee">
+  <text x="663" y="106" fill="#eaa79c">DIAGNOSTICS / DEMO</text><text x="941" y="106" text-anchor="end" fill="#9accaa">● SCANNING</text>
+  <path d="M662 118H942" stroke="#6c625a"/>
+  <text x="664" y="140">UI / checkout</text><text x="940" y="140" text-anchor="end" fill="#9accaa">CHECK</text>
+  <text x="664" y="165">API / payments</text><text x="940" y="165" text-anchor="end" fill="#ef9a8b">EDGE CASE</text>
+  <text x="664" y="190">TRACE / evidence</text><text x="940" y="190" text-anchor="end" fill="#9accaa">CAPTURE</text>
+  <path d="M662 203H942" stroke="#6c625a"/>
+  <text x="664" y="225" fill="#c8bfb4">SIGNAL / ANALYSIS</text>
+  <path d="M665 265h25l10-12 15 28 17-43 19 27h25l10-12 14 12h30l15-18 16 31 14-13h55" fill="none" stroke="#ef9a8b" stroke-width="2" stroke-linejoin="round"/>
+  <path class="motion" d="M665 265h25l10-12 15 28 17-43 19 27h25l10-12 14 12h30l15-18 16 31 14-13h55" fill="none" stroke="#fff2e8" stroke-width="2.5" stroke-dasharray="25 340"><animate attributeName="stroke-dashoffset" values="365;0" dur="3.8s" repeatCount="indefinite"/></path>
+  <text x="664" y="310" fill="#eaa79c">&gt; reproduce → isolate → report</text>
+ </g>
+ <g class="motion"><rect x="650" y="85" width="304" height="28" fill="url(#scan)"><animate attributeName="y" values="85;300;85" dur="6s" repeatCount="indefinite"/></rect><path d="M650 113H954" stroke="#e46b59" opacity=".75"><animateTransform attributeName="transform" type="translate" values="0 0;0 215;0 0" dur="6s" repeatCount="indefinite"/></path></g>
+</g>
 </svg>
